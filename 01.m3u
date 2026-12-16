@@ -1442,7 +1442,7 @@ https://tv-trtbelgesel-dai.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/N1h8m96/trtbelgesel.png",TRT BELGESEL
 https://tv-trtbelgesel.medya.trt.com.tr/master_480.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/N1h8m96/trtbelgesel.png",TRT BELGESEL
-http://exchange.cdnrdn.com:9090/TR/trtbelgeselhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/26-3/trtbel.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/TB5N8cN/trt2.png",TRT 2
 https://tv-trt2.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/kxjKk89/showmax.png",SHOW MAX
@@ -4835,5 +4835,5 @@ https://jmp2.uk/stvp-CHAJ0500413A
 https://jmp2.uk/stvp-DEAH3904006A
 #EXTINF:-1 tvg-logo="https://i.ibb.co/1KhQxpd/dlxwnt.png",DELUXE MUSIC WINTER TIME
 https://jmp2.uk/stvp-DE340000678
-#EXTINF:-1,Empty 012
+#EXTINF:-1,Empty 01
 http://indisponible
