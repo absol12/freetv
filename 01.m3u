@@ -269,6 +269,22 @@ https://tv.ngroup.be/live/ngrp:nrj_all/playlist.m3u8
 https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/nrj/tv/nrj-hits.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/zHn5Gf6X/nostubes.jpg",NOSTALGIE TUBES
 https://amg14552-amg14552c1-amgplt1044.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg14552-amg14552c1-amgplt1044/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/g3YTn6c/geneok.png",GÉNÉRATIONS TV
+https://edge11.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/QFGqz4QN/airconnecttv.png",AIR CONNECT TV
+https://tv.airconnectradio.com/live.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/K8XmqHm/zikcg.png",ZIK MUSIQUE
+https://vdo3.pro-fhi.net:3558/stream/play.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2hgmDs6/traceurb.png",TRACE URBAN FR
+https://channels.trace.plus/Traceprod/URBAN_FR.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/M5P1TMG/clubbing.png",CLUBBING TV
+https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/JB18vMW/bblack.png",BBLACK! AFRICA
+https://livevideo.vedge.infomaniak.com/livecast/ik:bblackafrica/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/JB18vMW/bblack.png",BBLACK! CARIBBEAN
+https://livevideo.vedge.infomaniak.com/livecast/ik:bblackcaribbean/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/JB18vMW/bblack.png",BBLACK! CLASSIK
+https://livevideo.vedge.infomaniak.com/livecast/ik:bblackclassik/manifest.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/hRfL6sps/stingray.png",STINGRAY TOTAL HITS FRANCE
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99994451
 #EXTINF:-1 tvg-logo="https://i.ibb.co/hRfL6sps/stingray.png",STINGRAY CHANSONS
@@ -281,28 +297,6 @@ https://lotus.stingray.com/manifest/ose-043ads-montreal/samsungtvplus/master.m3u
 https://lotus.stingray.com/manifest/ose-010ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/hRfL6sps/stingray.png",STINGRAY FRANCO POP
 https://lotus.stingray.com/manifest/ose-013ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/sdFK5T1d/mouv.png",LE MOUV'
-https://raw.githubusercontent.com/SebTV-prod/streams/refs/heads/main/ressources/dm/py/hls/mouv.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/BPzb19X/melody.png",ÉMOTION BY MÉLODY
-https://amg01736-harmonysecomgro-harmonymelody-samsungfr-n25pe.amagi.tv/playlist/amg01736-harmonysecomgro-harmonymelody-samsungfr/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/K8XmqHm/zikcg.png",ZIK MUSIQUE
-https://vdo3.pro-fhi.net:3558/stream/play.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/g3YTn6c/geneok.png",GÉNÉRATIONS TV
-https://edge11.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/QFGqz4QN/airconnecttv.png",AIR CONNECT TV
-https://tv.airconnectradio.com/live.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/M5P1TMG/clubbing.png",CLUBBING TV
-https://d1j2csarxnwazk.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uze1m6xh4fiyr-ssai-prd/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2hgmDs6/traceurb.png",TRACE URBAN
-https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2hgmDs6/traceurb.png",TRACE URBAN
-https://amg01131-tracetv-traceurbanuk-samsunguk-6r213.amagi.tv/playlist/amg01131-tracetv-traceurbanuk-samsunguk/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/JB18vMW/bblack.png",BBLACK! AFRICA
-https://livevideo.vedge.infomaniak.com/livecast/ik:bblackafrica/manifest.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/JB18vMW/bblack.png",BBLACK! CARIBBEAN
-https://livevideo.vedge.infomaniak.com/livecast/ik:bblackcaribbean/manifest.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/JB18vMW/bblack.png",BBLACK! CLASSIK
-https://livevideo.vedge.infomaniak.com/livecast/ik:bblackclassik/manifest.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/brFBnw8/vevopop.png",VEVO POP
 https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/brFBnw8/vevopop.png",VEVO POP FAST
@@ -359,10 +353,16 @@ https://amg02162-amg02162c4-samsung-fr-10083.playouts.now.amagi.tv/ts-eu-w1-n2/p
 https://d37aiu112stb78.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-l64mdrsnz9wn3/feed/samsung/streams/SUPERTOONS_FR/master.m3u8?token=737aa2c3f17862a448f403cd2ac2b5ef1a0c413e1cf080a13a19cea99119221f
 #EXTINF:-1 tvg-logo="https://i.ibb.co/CT2sJDy/nrjhitstv.png" user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",NRJ HITS (backup)
 https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/26-3/nrjhits.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/sdFK5T1d/mouv.png",LE MOUV' (offline)
+https://raw.githubusercontent.com/SebTV-prod/streams/refs/heads/main/ressources/dm/py/hls/mouv.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/BPzb19X/melody.png",ÉMOTION BY MÉLODY (deadlink)
+https://amg01736-harmonysecomgro-harmonymelody-samsungfr-n25pe.amagi.tv/playlist/amg01736-harmonysecomgro-harmonymelody-samsungfr/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/2hgmDs6/traceurb.png",TRACE URBAN (backup)
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-traceurban-samsungnz/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/2hgmDs6/traceurb.png",TRACE URBAN (backup)
-https://channels.trace.plus/Traceprod/URBAN_FR.m3u8
+https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8 (backup)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2hgmDs6/traceurb.png",TRACE URBAN (backup)
+https://amg01131-tracetv-traceurbanuk-samsunguk-6r213.amagi.tv/playlist/amg01131-tracetv-traceurbanuk-samsunguk/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/2hgmDs6/traceurb.png",TRACE URBAN (backup)
 https://amg01131-tracetv-amg01131c1-rakuten-us-1081.playouts.now.amagi.tv/playlist/amg01131-tracetvfast-traceurban-rakutenus/playlist.m3u8
 
