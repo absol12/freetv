@@ -271,6 +271,8 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/nrj
 https://amg14552-amg14552c1-amgplt1044.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg14552-amg14552c1-amgplt1044/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/hRfL6sps/stingray.png",STINGRAY TOTAL HITS FRANCE
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99994451
+#EXTINF:-1 tvg-logo="https://i.ibb.co/hRfL6sps/stingray.png",STINGRAY CHANSONS
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99994452
 #EXTINF:-1 tvg-logo="https://i.ibb.co/sdFK5T1d/mouv.png",LE MOUV'
 https://raw.githubusercontent.com/SebTV-prod/streams/refs/heads/main/ressources/dm/py/hls/mouv.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/BPzb19X/melody.png",ÉMOTION BY MÉLODY
