@@ -277,9 +277,9 @@ https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=9999445
 https://d1qpj8iys7egju.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ieu7pjepuoxhd/manifest/ose-014ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/hRfL6sps/stingray.png",STINGRAY FRANCO RETRO
 https://lotus.stingray.com/manifest/ose-043ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/hRfL6sps/stingray.png",STINGRAY COUNTRY
+#EXTINF:-1 tvg-logo="https://i.ibb.co/hRfL6sps/stingray.png",STINGRAY FRANCO COUNTRY
 https://lotus.stingray.com/manifest/ose-010ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/hRfL6sps/stingray.png",STINGRAY POP
+#EXTINF:-1 tvg-logo="https://i.ibb.co/hRfL6sps/stingray.png",STINGRAY FRANCO POP
 https://lotus.stingray.com/manifest/ose-013ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/sdFK5T1d/mouv.png",LE MOUV'
 https://raw.githubusercontent.com/SebTV-prod/streams/refs/heads/main/ressources/dm/py/hls/mouv.m3u8
