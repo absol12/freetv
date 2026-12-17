@@ -269,6 +269,8 @@ https://tv.ngroup.be/live/ngrp:nrj_all/playlist.m3u8
 https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/nrj/tv/nrj-hits.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/zHn5Gf6X/nostubes.jpg",NOSTALGIE TUBES
 https://amg14552-amg14552c1-amgplt1044.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg14552-amg14552c1-amgplt1044/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/hRfL6sps/stingray.png",STINGRAY TOTAL HITS FRANCE
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99994451
 #EXTINF:-1 tvg-logo="https://i.ibb.co/sdFK5T1d/mouv.png",LE MOUV'
 https://raw.githubusercontent.com/SebTV-prod/streams/refs/heads/main/ressources/dm/py/hls/mouv.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/BPzb19X/melody.png",ÉMOTION BY MÉLODY
@@ -485,6 +487,8 @@ https://amg01546-amg01546c1-rakuten-gb-9592.playouts.now.amagi.tv/ts-eu-w1-n2/pl
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01546-ftv-fashiontv-xiaomi/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/spnvQmbV/popcorn.png",POPCORN (source backup)
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=5940
+#EXTINF:-1 tvg-logo="https://i.ibb.co/9kjQ4pFC/cpassorcier.jpg",C'EST PAS SORCIER (EN BOUCLE) [backup]
+https://amg30706-amg30706c2-amgplt0030.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg30706-amg30706c2-amgplt0030/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/8rcTV8C/festcannes.jpg",FESTIVAL DE CANNES [EVENT OFF]
 https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/26-1/festvcannes.m3u8
 
