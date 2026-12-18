@@ -14,7 +14,7 @@ https://euronews-live-fra-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b74
 #EXTINF:-1 tvg-logo="https://i.ibb.co/XxgyM8r8/tv5minfo.png",TV5MONDE INFO
 https://ott.tv5monde.com/Content/HLS/Live/channel(info)/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/ZBqk6mK/lemedia.jpg",LE MÉDIA TV
-https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/dm1/lemediadm1.m3u8
+https://tvradiozap.eu/tools/cof-m3u8.php/yt/UCSEPDL0riu03eZj92asZ09A.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/RGPQCmYD/tvlfr.png",TVL - TV LIBERTÉS [PROMO]
 https://video.twimg.com/amplify_video/1929231504401469440/pl/WksBCUIWBSVQZCYc.m3u8?tag=14&variant_version=1
 #EXTINF:-1 tvg-logo="https://i.ibb.co/D7w9h7Q/rt.png",RT EN FRANÇAIS
@@ -153,6 +153,8 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/fra
 https://d2j98tkhxr36u7.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-a4jidv0z7fekj/BRUT_FR.m3u8?ads.ads_cdn=cf&ads.cdn=cf&ads.service_id=FR700007HY
 #EXTINF:-1 tvg-logo="https://i.ibb.co/RGPQCmYD/tvlfr.png",TVL TV LIBERTÉS [PROMO] (backup)
 https://video.twimg.com/amplify_video/2058475935494471681/pl/sBNd1gIm_tEXZxec.m3u8?tag=14&variant_version=1
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ZBqk6mK/lemedia.jpg",LE MÉDIA TV (offwrkflow)
+https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/dm1/lemediadm1.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/HfcRhGCJ/rtsinfo.png",RTS INFO SUISSE (backup)
 https://rtsinfo-f.akamaized.net/out/v1/lsvs/rts-info/hbbtv/master.mpd?dw=7201
 
@@ -351,6 +353,8 @@ https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://amg02162-amg02162c4-samsung-fr-10083.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02162-newenconnect-kidschannel-samsungfr/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/F4hvzb62/supertoons.jpg",SUPER TOONS
 https://d37aiu112stb78.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-l64mdrsnz9wn3/feed/samsung/streams/SUPERTOONS_FR/master.m3u8?token=737aa2c3f17862a448f403cd2ac2b5ef1a0c413e1cf080a13a19cea99119221f
+#EXTINF:-1 tvg-logo="https://i.ibb.co/DgRvmbXQ/cartoonito.jpg",CARTOONITO
+https://tvradiozap.eu/tools/cof-m3u8.php/yt/UCjSg0PDVShgNIfEC8FEdXzA.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/CT2sJDy/nrjhitstv.png" user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",NRJ HITS (backup)
 https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/26-3/nrjhits.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/sdFK5T1d/mouv.png",LE MOUV' (offline)
