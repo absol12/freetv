@@ -41,8 +41,8 @@ jobs:
         run: |
           erstrm=${erstrm}
           dastrm=${dastrm}
-          sed -i "\|daioncdn.net/nowtv| c $dastrm" 01.m3u
-          sed -i "\|ercdn.net/nowtv| c $erstrm" 01.m3u
+          sed -i "\|daioncdn.net/nowtv| c $dastrm" freeiptv.m3u
+          sed -i "\|ercdn.net/nowtv| c $erstrm" freeiptv.m3u
         
       - name: git add
         run: |
@@ -52,6 +52,6 @@ jobs:
       - name: commit & push
         run: |
           git pull
-          git add 01.m3u
+          git add freeiptv.m3u
           git commit -m "nowtur1b updated"
           git push
