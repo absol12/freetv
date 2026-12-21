@@ -2802,9 +2802,9 @@ https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/free/tv1?m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/9tsD8WP/TV2Al.png",TV2 CANAL ALG
 https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/free/tv2?m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/yQmcHjz/echourouk.png",ECHOROUK
-http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/pPwR2Tc/ennahar.png",ENNAHAR
-http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/pPwR2Tc/ennahar.png",ENNAHAR
 https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/free/ennahar?m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/y5rY7zJ/heddaf.png",EL HEDDAF
@@ -2812,15 +2812,15 @@ https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/free/elheddaf?m3u8
 #EXTINF:-1  tvg-logo="https://i.ibb.co/Gn19S8p/al24dz.png",AL24 NEWS
 https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/zhc4X4cr/wataniadz.jpg",WATANIYA DZ
-http://edge01.cdn.omxx.net/live/ar/dz/xx/elwatania_algerie/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/elwatania_algerie/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/BfwWGdQ/djan1.png",EL DJAZAIR N1
-http://edge01.cdn.omxx.net/live/ar/dz/xx/eldajazair_n1/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/eldajazair_n1/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/sVMjt0y/bahia.png",BAHIA
-http://edge01.cdn.omxx.net:80/live/ar/dz/xx/bahia/index.m3u8
+http://edge02.cdn.omxx.net:80/live/ar/dz/xx/bahia/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/ByPHXnt/bilad.png",EL BILAD
-http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/HzvjJq6/samira.png",SAMIRA
-http://edge01.cdn.omxx.net/live/ar/dz/xx/samira/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/samira/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/fMMBKqc/kan11.png" group-title="18. |IL|🇮🇱 ISRAEL ישראל",KAN 11 כאן
