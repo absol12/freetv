@@ -299,6 +299,16 @@ https://lotus.stingray.com/manifest/ose-043ads-montreal/samsungtvplus/master.m3u
 https://lotus.stingray.com/manifest/ose-010ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/hRfL6sps/stingray.png",STINGRAY FRANCO POP
 https://lotus.stingray.com/manifest/ose-013ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/GfT1q1Dm/nrjj.jpg",NRJ CITY
+https://nrjcityzen-channel.vodfactorychannels.com/manifest.mpd?bpkio_serviceid=ba9a56ce0a9bfa26a843c18625586553
+#EXTINF:-1 tvg-logo="https://i.ibb.co/GfT1q1Dm/nrjj.jpg",NRJ RAIN
+https://nrjrainlover-channel.vodfactorychannels.com/manifest.mpd?bpkio_serviceid=ba9a56ce0a9bfa26954eb3c1f1f60332
+#EXTINF:-1 tvg-logo="https://i.ibb.co/GfT1q1Dm/nrjj.jpg",NRJ WATER
+https://nrjunderwater-channel.vodfactorychannels.com/manifest.mpd?bpkio_serviceid=ba9a56ce0a9bfa26e726cde5984c0b4c
+#EXTINF:-1 tvg-logo="https://i.ibb.co/GfT1q1Dm/nrjj.jpg",NRJ ESCAPE
+https://nrjescape-channel.vodfactorychannels.com/manifest.mpd?bpkio_serviceid=ba9a56ce0a9bfa268b10ad20f617769e
+#EXTINF:-1 tvg-logo="https://i.ibb.co/GfT1q1Dm/nrjj.jpg",NRJ COZY
+https://nrjcozy-channel.vodfactorychannels.com/manifest.mpd?bpkio_serviceid=ba9a56ce0a9bfa268b08f2bfd35f1ae5
 #EXTINF:-1 tvg-logo="https://i.ibb.co/brFBnw8/vevopop.png",VEVO POP
 https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/brFBnw8/vevopop.png",VEVO POP FAST
@@ -953,6 +963,8 @@ https://production-fast-mcrtv.content.okast.tv/channels/2116dc08-1959-465d-857f-
 https://section
 #EXTINF:-1 tvg-logo="https://i.ibb.co/CKmJVCGT/launebe.png",LA UNE RTBF
 https://c9851ec-rbm-hilv-fsly.cdn.redbee.live/L22/6d35e26e/1bffdaaf.isml/.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/CKmJVCGT/launebe.png",LA UNE RTBF
+http://41.205.93.154/LA-UNE/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/CKmJVCGT/launebe.png" drm="ClearKey", drmkey="cbdd636bb2e44f1fa6ebd41f46a3cc52:e6ab6c56a79962dcab612e9dc4fea986",LA UNE RTBF (backup)
 https://c9851ec-rbm-hilv-fsly.cdn.redbee.live/L26/669bb376/abbf72be.isml/.mpd
 #EXTINF:-1 tvg-logo="https://i.ibb.co/CKmJVCGT/launebe.png" drm="ClearKey", drmkey="cbdd636bb2e44f1fa6ebd41f46a3cc52:e6ab6c56a79962dcab612e9dc4fea986",LA UNE RTBF (backup)
@@ -3649,6 +3661,8 @@ https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8
 https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bvhL81z/masrah-msr.png" user-agent="VLC/3.0.18 LibVLC/3.0.18" referer="https://mbc.net/",MASRAH MSR
 https://shd-amg-fast.edgenextcdn.net/tx009/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/0VGrLr4c/zeeone.png",ZEE ALWAN
+https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/GY8sL6y/tabiear.png",TABIE HIKAYAT
 https://vod.kwikmotion.com/qmcvod/smil:itwfcdn/qmc/2132774-n5968S2PR4891VB.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/GY8sL6y/tabiear.png",TABIE NOW
