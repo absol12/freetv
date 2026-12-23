@@ -302,7 +302,9 @@ https://lotus.stingray.com/manifest/ose-013ads-montreal/samsungtvplus/master.m3u
 #EXTINF:-1 tvg-logo="https://i.ibb.co/GfT1q1Dm/nrjj.jpg",NRJ CITY
 https://nrjcityzen-channel.vodfactorychannels.com/manifest.mpd?bpkio_serviceid=ba9a56ce0a9bfa26a843c18625586553
 #EXTINF:-1 tvg-logo="https://i.ibb.co/GfT1q1Dm/nrjj.jpg",NRJ RAIN
-https://nrjrainlover-channel.vodfactorychannels.com/manifest.mpd?bpkio_serviceid=ba9a56ce0a9bfa26954eb3c1f1f60332
+https://nrjrainlover-channel.vodfactorychannels.com/playlist.m3u8?bpkio_serviceid=ba9a56ce0a9bfa26019988340480ae88
+#EXTINF:-1 tvg-logo="https://i.ibb.co/GfT1q1Dm/nrjj.jpg",NRJ WAVES
+https://origin.waves.vodfactorychannels.com/manifest.mpd
 #EXTINF:-1 tvg-logo="https://i.ibb.co/GfT1q1Dm/nrjj.jpg",NRJ WATER
 https://nrjunderwater-channel.vodfactorychannels.com/manifest.mpd?bpkio_serviceid=ba9a56ce0a9bfa26e726cde5984c0b4c
 #EXTINF:-1 tvg-logo="https://i.ibb.co/GfT1q1Dm/nrjj.jpg",NRJ ESCAPE
@@ -4767,6 +4769,8 @@ https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a44
 https://amg00663-skynews-skynewsau-samsungau-r7n40.amagi.tv/playlist/amg00663-skynews-skynewsau-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/8MBM4M1/skyn.png",SKY NEWS AUSTRALIA
 https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/VcbWXnWm/news24aus.jpg",NEWS 24 AU
+https://skynewsau-live-premium.akamaized.net/hls/live/2105299/skynews/live.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/94BB1cD/indiatod.jpg",INDIA TODAY
 https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/prZ8kjdR/Wion.png",WION NEWS INDIA
