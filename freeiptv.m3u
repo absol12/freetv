@@ -179,6 +179,8 @@ https://gitlab.com/-/snippets/6007730/raw/main/6m2.m3u8
 https://alive-tf1-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNDkuMTAyLjI0NS4xMzUiLCJjbWNkIjoiIiwiZXhwIjoxNzk4MTI5NTAzLCJnaWQiOiJlNzIwMzhjMzU5NDg0MDc1YjgzOGUwNjY5NWI3ZDQ5NiIsImlhdCI6MTc5ODExNTEwMywiaXNzIjoiZGVsaXZlcnkiLCJtYXhiIjowLCJzdGVtIjoiL3Byb2QvVEYxL2NtYWYvb3V0Iiwic3ViIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJ2aWRlb2lkIjoiIn0.9dAaHLJ31vvm-JqewMEX6Ph17cstrWKiIj__apbAvKU/prod/TF1/cmaf/out/TF1.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/BBpR1Wx/tf1.png",TF1 CDN
 https://alive-tf1-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiI5MC42My4yMjkuMTU2IiwiY21jZCI6IiIsImV4cCI6MTc5ODEyOTkzMSwiZ2lkIjoiYzQzNWIzMjliY2I2NDE2Mzk4YzEzMjFlNWVhOTJkMDciLCJpYXQiOjE3OTgxMTU1MzEsImlzcyI6ImRlbGl2ZXJ5IiwibWF4YiI6MCwic3RlbSI6Ii9wcm9kL1RGMS9jbWFmL291dCIsInN1YiI6ImM0MzViMzI5YmNiNjQxNjM5OGMxMzIxZTVlYTkyZDA3IiwidmlkZW9pZCI6IiJ9.aJaEm6EKk2ro0F5oF0nhHAU45wo9lJD5iUde3_rcSq0/prod/TF1/cmaf/out/TF1.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/CKmJVCGT/launebe.png",LA UNE :)
+http://41.205.93.154/LA-UNE/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/GkjLyFv/la1ereom.png",FRANCE LA 1ʳᵉ N.C. <3
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/nouvelle-caledonie-1ere.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/GxWtcTm/fr2bl.png",FRANCE 2 SSAI
@@ -251,6 +253,8 @@ https://raw.githubusercontent.com/mikekaprielian/rtnaodhor93n398/refs/heads/main
 https://gitlab.com/-/snippets/6000776/raw/main/f1t.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/BBpR1Wx/tf1.png",TF1 WEB
 https://live-tf1-hls-ssai.cdn-0.diff.tf1.fr/ey.alelouiya/out/v1/2a5ef2a4ce4a41209e0a881074d15932/tf1-cmaf/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/BBpR1Wx/tf1.png",TF1 ALT
+https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/26-3/tfun.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/BPpZPBn/arte.png",ARTE ↺30MN
 https://standby
 #EXTINF:-1 tvg-logo="https://i.ibb.co/BPpZPBn/arte.png",ARTE FR (backup)
@@ -967,6 +971,16 @@ https://section
 https://c9851ec-rbm-hilv-fsly.cdn.redbee.live/L22/6d35e26e/1bffdaaf.isml/.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/CKmJVCGT/launebe.png",LA UNE RTBF
 http://41.205.93.154/LA-UNE/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/CKmJVCGT/launebe.png" drm="ClearKey", drmkey="adca25b8779e4168a0cd710f59f61ccf:be5383ed3cd8079f4ffe78ad067f476a",LA UNE RTBF (backups)
+https://c9851ec-rbm-hilv-fsly.cdn.redbee.live/L26/6b640fa2/a765d074.isml/.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co/CKmJVCGT/launebe.png" drm="ClearKey", drmkey="adca25b8779e4168a0cd710f59f61ccf:be5383ed3cd8079f4ffe78ad067f476a",LA UNE RTBF (backups)
+https://c9851ec-rbm-hilv-fsly.cdn.redbee.live/L26/669bb376/abbf72be.isml/.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co/CKmJVCGT/launebe.png" drm="ClearKey", drmkey="adca25b8779e4168a0cd710f59f61ccf:be5383ed3cd8079f4ffe78ad067f476a",LA UNE RTBF (backups)
+https://c9851ec-rbm-hilv-fsly.cdn.redbee.live/L26/669bb376/9069a322.isml/.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co/CKmJVCGT/launebe.png" drm="ClearKey", drmkey="adca25b8779e4168a0cd710f59f61ccf:be5383ed3cd8079f4ffe78ad067f476a",LA UNE RTBF (backups)
+https://c9851ec-rbm-hilv-fsly.cdn.redbee.live/L26/669bb376/abbf72be.isml/.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/CKmJVCGT/launebe.png" drm="ClearKey", drmkey="cbdd636bb2e44f1fa6ebd41f46a3cc52:e6ab6c56a79962dcab612e9dc4fea986",LA UNE RTBF (backup)
+https://c9851ec-rbm-hilv-fsly.cdn.redbee.live/L26/6b640fa2/a765d074.isml/.mpd
 #EXTINF:-1 tvg-logo="https://i.ibb.co/CKmJVCGT/launebe.png" drm="ClearKey", drmkey="cbdd636bb2e44f1fa6ebd41f46a3cc52:e6ab6c56a79962dcab612e9dc4fea986",LA UNE RTBF (backup)
 https://c9851ec-rbm-hilv-fsly.cdn.redbee.live/L26/669bb376/abbf72be.isml/.mpd
 #EXTINF:-1 tvg-logo="https://i.ibb.co/CKmJVCGT/launebe.png" drm="ClearKey", drmkey="cbdd636bb2e44f1fa6ebd41f46a3cc52:e6ab6c56a79962dcab612e9dc4fea986",LA UNE RTBF (backup)
@@ -2893,6 +2907,10 @@ https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/isr2/comedy
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/HDCCBfT1/frtvmako.png" user-agent="SmartOsTV",FREETV CLIPS
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/music_il/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/HDCCBfT1/frtvmako.png" user-agent="SmartOsTV",FREETV LIFESTYLE
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_lifestyle/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/HDCCBfT1/frtvmako.png" user-agent="SmartOsTV",FREETV STARZ
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/starz/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/HDCCBfT1/frtvmako.png" user-agent="SmartOsTV",FREETV CINE
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_israeli_movies/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/d0WR3njy/keshet.png" user-agent="SmartOsTV",MAKO ERETZ
