@@ -1184,7 +1184,7 @@ http://vhxyrsly.rocketcdn.com/meltemtv/chunklist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/tXdf2YF/ulusal22.png",ULUSAL KANAL
 https://internettv.guventechnology.com/hls/ulusaltv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/VP8pfs9/koza.jpg",KOZA
-https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/26-3/koza3.m3u8
+https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/chunks.m3u8
 #EXTINF:-1 tvg-logo=" https://i.ibb.co/wrMn5rgQ/mktv.png",MK TV
 https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/wdwm0fn/haberturk.png",HABER TÜRK
@@ -1267,6 +1267,8 @@ https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/26-3/koza0.
 https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/26-3/koza1.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/VP8pfs9/koza.jpg",KOZA (backup)
 https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/26-3/koza2.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/VP8pfs9/koza.jpg",KOZA (backup)
+https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/26-3/koza3.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/wdwm0fn/haberturk.png",HABER TÜRK (backup)
 https://tv.ensonhaber.com/haberturk/haberturk.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/wdwm0fn/haberturk.png",HABER TÜRK (backup)
@@ -2817,6 +2819,10 @@ https://streaming.toutech.net/live/jtv/index.m3u8
 http://streaming.toutech.net:1935/live/mp4:jawharafm.sdp/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/8DxdBPf/Attessia9.png",ATTASIA 9
 https://cdn.bestream.io:19360/alqanat9/alqanat9.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/tPzcMrYb/nessma2.png",NESSMA
+http://edge02.cdn.omxx.net/live/ar/tn/xx/nessma_ejdida/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/R4zWyxCh/hiwaretoun.jpg",EL HIWAR ETTOUNSI
+http://edge02.cdn.omxx.net/live/ar/tn/xx/elhiwar_ettounsi/index.m3u8
 #EXTINF:-1 group-title="17. |MA-DZ-TN|🇲🇦🇩🇿🇹🇳 MAGHREB المغرب",--- |DZ:🇩🇿 ALGÉRIE| ---
 https://blank
 #EXTINF:-1 tvg-logo="https://i.ibb.co/xY39PSC/TV1-ENTV.png",TV1 ENTV
