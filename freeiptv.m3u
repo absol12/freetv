@@ -1172,7 +1172,7 @@ https://hls.newworldtv.com/nw-economie/video/live_3.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Bt6frts/trthaber.png" group-title="7. |TR|🇹🇷 HABER ℹ️📰",TRT HABER
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bLpTdYZ/tv100.png",TV 100
-https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/26-3/tv1001.m3u8
+https://tv.ensonhaber.com/tv100/tv100.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/k58p7P2/hglobal.png",HABER GLOBAL
 https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/26-3/global2.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/B40rjP3/szc1.png",SÖZCÜ TV
@@ -1345,8 +1345,8 @@ https://yt.tecostream.xyz/live/tv100?m3u8
 https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/26-3/tv1002.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bLpTdYZ/tv100.png",TV 100 (backup)
 https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/26-3/tv1003.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/bLpTdYZ/tv100.png",TV 100 (notclear)
-https://tv.ensonhaber.com/tv100/tv100.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bLpTdYZ/tv100.png",TV 100 (backup)
+https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/26-3/tv1001.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/k58p7P2/hglobal.png",HABER GLOBAL (notclear)
 https://ensonhaber-live.ercdn.net/haberglobal/haberglobal.m3u8
 
