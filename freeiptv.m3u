@@ -1066,7 +1066,7 @@ https://tv.ensonhaber.com/tv100/tv100.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/k58p7P2/hglobal.png",HABER GLOBAL
 https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/26-3/global2.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/B40rjP3/szc1.png",SÖZCÜ TV
-https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/26-3/szc2.m3u8
+https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/26-3/szc0.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/ds3vjbt5/krt266.jpg",KRT
 https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/26-3/krt1.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Fq0ZvYG/meltemtvt.png",MELTEM
@@ -1206,7 +1206,7 @@ https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/ytbe/sozcut
 #EXTINF:-1 tvg-logo="https://i.ibb.co/B40rjP3/szc1.png",SÖZCÜ WEB (offbackup)
 https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/ytbe/szcytbe.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/B40rjP3/szc1.png",SÖZCÜ WEB (onlineup)
-https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/26-3/szc0.m3u8
+https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/26-3/szc2.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/B40rjP3/szc1.png",SÖZCÜ WEB (onlineup)
 https://raw.githubusercontent.com/sunarproje/yt/main/streams/szc.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/B40rjP3/szc1.png",SÖZCÜ WEB (onlineup)
